@@ -1,0 +1,4 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Speedo — <%= title %></title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/app.css"></head><body>
+<nav><strong>Speedo</strong><% [['/','رفع الملفات'],['/history','السجل'],['/reports','التقارير']].forEach(([href,label]) => { %><a href="<%= href %>" <%= label === title ? 'aria-current=page' : '' %>><%= label %></a><% }) %></nav>
+<main><h1><%= title %></h1>
